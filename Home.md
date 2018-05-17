@@ -38,13 +38,13 @@ ICEPAY Module page www.icepay.com
 ### 1.3 Compatibility
 
 ICEPAY Shopware 5 Payment Module is compatible with the following  Shopware versions: 
-Compatible with      | Version  
------------- | -------------- 
-Latest Shop version  | 5.2
-MySQL min supported version |5.5
-MySQL latest supported version |5.7.17
-PHP 5.x min supported version |5.6.4 
-PHP 7.x min supported version |7.1
+
+Latest Shop version              5.2
+MySQL min supported version      5.5
+MySQL latest supported version   5.7.17
+PHP 5.x min supported version    5.6.4 
+PHP 7.x min supported version    7.1
+
 Compatibility with other versions of Shopware has not been tested.
 
 [**2. Installation Procedure**](https://github.com/ICEPAY/Shopware-5/wiki/2.-Installation-Procedure)
