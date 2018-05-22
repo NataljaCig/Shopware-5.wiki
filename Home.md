@@ -49,4 +49,5 @@ Compatibility with other versions of Shopware has not been tested.
 _______________________________________________________________________________
 
 [**2. Installation Procedure**](https://github.com/NataljaCig/Shopware-5/wiki/2.-Installation-Procedure)
+
 [**3. Configuration**](https://github.com/NataljaCig/Shopware-5/wiki/3.-Configuration)
